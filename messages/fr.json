@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "experience": "Expérience",
+    "education": "Parcours",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Ingénieur Frontend",
+    "subtitle": "Je crée des expériences numériques accessibles et parfaites pour le web.",
+    "description": "",
+    "scroll": "Défiler pour explorer"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "heading": "Développeur Web Fullstack Passionné",
+    "description1": "Développeur web fullstack JS avec 5 ans d'expérience, je me spécialise dans la création de sites web modernes et performants. Mon expertise couvre l'ensemble du cycle de développement, de la conception à la mise en production, en passant par l'intégration web pixel-perfect.",
+    "description2": "Spécialisé en Next.js, React.js et TypeScript, je transforme les designs en interfaces web responsives et accessibles. Mon approche combine rigueur technique, attention aux détails et optimisation des performances pour livrer des expériences utilisateur exceptionnelles.",
+    "description3": "Que ce soit pour des applications web complexes, des plateformes d'entreprise ou des projets freelance, j'apporte une expertise technique solide et une passion pour l'excellence dans chaque ligne de code.",
+    "features": {
+      "cleanCode": {
+        "title": "Next.js & React.js",
+        "description": "Développement d'applications web modernes avec Next.js et React.js, en utilisant les meilleures pratiques et architectures scalables"
+      },
+      "creativeDesign": {
+        "title": "Intégration Web Pixel Perfect",
+        "description": "Transformation de maquettes en sites web responsives et pixel-perfect, avec une attention méticuleuse aux détails et à l'expérience utilisateur"
+      },
+      "fastPerformance": {
+        "title": "TypeScript & Performance",
+        "description": "Développement en TypeScript pour un code robuste et typé, avec optimisation des performances et des temps de chargement"
+      }
+    }
+  },
+  "experience": {
+    "title": "Expérience",
+    "items": [
+      {
+        "title": "Développeur Fullstack",
+        "company": "Freelance Tunisia",
+        "period": "Mai 2025 - Présent",
+        "description": "Assurer la maintenance, l'optimisation et l'évolution d'un projet complexe structuré en Turborepo incluant une application Next.js, une application React Native et un backend .NET. Développer et intégrer de nouveaux modules dans les différentes parties du projet (web, mobile et backend), en respectant les bonnes pratiques de performance et d'architecture. Concevoir et implémenter la partie front-end web et mobile d'une application de gestion d'absence, incluant l'interface utilisateur, les flux fonctionnels et l'intégration API.",
+        "technologies": ["Next.js", "React Native", "TypeScript", ".NET Core", "Turborepo"]
+      },
+      {
+        "title": "Développeur Fullstack JS",
+        "company": "Sofia Technologies",
+        "period": "Janvier 2025 - Avril 2025",
+        "description": "Identification, analyse et correction des bugs dans le RMS pour assurer la stabilité et la performance optimale du système. Mise en place de systèmes de traçage pour monitorer le trafic dans le Revenue Management System (RMS). Documentation des modifications et des processus d'intégration pour garantir la traçabilité et faciliter la maintenance du système.",
+        "technologies": ["Vue.js", "Nuxt.js", "Node.js", "Express.js", "TypeScript", "JIRA"]
+      },
+      {
+        "title": "Développeur Frontend",
+        "company": "Forvis Mazars Tunis",
+        "period": "Décembre 2022 - Décembre 2024",
+        "description": "Création d'une plateforme pour les Mazariens, incluant un fil d'actualité, des liens utiles, et des formulaires professionnels. Conception d'une UI en Next.js et Tailwind pour évaluer les performances. Développement d'un système pour évaluer et gérer le contrôle interne, avec suivi en temps réel et reporting. Création d'une interface ergonomique pour gérer les actifs financiers avec des tableaux de bord interactifs. Développement de bibliothèques de composants modulaires, réutilisables et documentés.",
+        "technologies": ["Angular", "React.js", "Next.js", "Redux Toolkit", "TypeScript", "Tailwind CSS", "Storybook", "JIRA", "Bitbucket", "Azure DevOps", "Git", "Figma"]
+      },
+      {
+        "title": "Développeur Fullstack",
+        "company": "ACOBA Monastir",
+        "period": "Mars 2021 - Novembre 2022",
+        "description": "Développement d'une plateforme pour surveiller en temps réel les flux de caméras de sécurité, utilisant Node.js, Express.js, et React.js pour assurer performance et scalabilité. Création de bibliothèques réutilisables et implémentation d'API RESTful pour la communication entre les composants. Documentation du code avec Swagger et Postman. Déploiement sur AWS Elastic Beanstalk avec stockage sécurisé sur Amazon S3.",
+        "technologies": ["Node.js", "Express.js", "React.js", "Material-UI", "PHP", "CakePHP", "jQuery", "GitLab", "ClickUp", "AWS", "MySQL"]
+      },
+      {
+        "title": "Développeur Frontend (Télétravail)",
+        "company": "ICIGAI Dubai, United Arab Emirates",
+        "period": "Septembre 2020 - Février 2021",
+        "description": "Développement de sites web entièrement responsive à partir de maquettes réalisées avec Adobe XD. Utilisation de fonctionnalités avancées telles que les Media Queries et les techniques de mise en page flexible. Conception et développement d'une plateforme de création de chatbots avec API RESTful en Node.js. Développement d'une interface utilisateur intuitive avec Angular8 et création d'une application mobile utilisant Ionic.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Angular", "Ionic", "TypeScript", "Node.js", "GitLab"]
+      },
+      {
+        "title": "Stage Technicien",
+        "company": "Sofia Technologies",
+        "period": "Juillet 2019",
+        "description": "Réalisation d'une application Mobile Lost and Found en Flutter pour iOS et Android, offrant une expérience fluide pour la recherche d'objets perdus.",
+        "technologies": ["Flutter", "Dart", "Ionic", "React Native"]
+      }
+    ]
+  },
+  "education": {
+    "title": "Parcours Académique & Certifications",
+    "academic": {
+      "title": "Parcours Académique",
+      "items": [
+        {
+          "degree": "Diplôme national d'ingénieur en informatique",
+          "institution": "Institut supérieur des sciences appliquées et de technologie Sousse",
+          "period": "Septembre 2017 - Octobre 2020",
+          "description": ""
+        },
+        {
+          "degree": "Cycle préparatoire intégré MPI",
+          "institution": "Institut supérieur des sciences appliquées et de technologie Sousse",
+          "period": "Septembre 2015 - Juin 2017",
+          "description": ""
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "viewCertificate": "Voir le certificat",
+      "items": [
+        {
+          "name": "Les essentiels de la conteneurisation Docker",
+          "issuer": "Mirantis Training",
+          "period": "Février 2024 - Mars 2024",
+          "description": "Certificat: Les essentiels de la conteneurisation Docker",
+          "link": "https://certification.mirantis.com/83daad8b-01d5-4d8d-9e81-a40631f5ff34#gs.agr882"
+        },
+        {
+          "name": "Certificat Ecoconception de service numérique",
+          "issuer": "greenIT.fr",
+          "period": "Janvier 2024 - Février 2024",
+          "description": "Certificat Ecoconception de service numérique",
+          "link": "https://certificat.greenit.fr/certificats/2024.03.13-0-4FXS7-ECO25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Je suis toujours ouvert à discuter de nouveaux projets, d'idées créatives ou d'opportunités pour faire partie de vos visions.",
+    "info": {
+      "email": "Email",
+      "phone": "Téléphone & WhatsApp",
+      "location": "Adresse"
+    },
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé avec succès ! Je vous répondrai bientôt.",
+      "error": "Échec de l'envoi du message. Veuillez réessayer ou me contacter directement.",
+      "placeholders": {
+        "name": "Votre nom",
+        "email": "votre.email@exemple.com",
+        "message": "Votre message"
+      }
+    }
+  },
+  "footer": {
+    "description": "Développeur Front End & Fullstack passionné par la création d'expériences web exceptionnelles.",
+    "quickLinks": "Liens rapides",
+    "connect": "Connexion",
+    "builtWith": "Construit avec",
+    "deployedWith": "Déployé avec",
+    "copyright": "Créé par",
+    "allRightsReserved": "Tous droits réservés."
+  }
+}
+

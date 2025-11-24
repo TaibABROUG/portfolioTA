@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Front End Engineer",
+    "subtitle": "I build accessible, pixel-perfect digital experiences for the web.",
+    "description": "",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "title": "About Me",
+    "heading": "Passionate Fullstack Web Developer",
+    "description1": "Fullstack JS web developer with 5 years of experience, I specialize in creating modern and performant websites. My expertise covers the entire development cycle, from design to production, including pixel-perfect web integration.",
+    "description2": "Specialized in Next.js, React.js, and TypeScript, I transform designs into responsive and accessible web interfaces. My approach combines technical rigor, attention to detail, and performance optimization to deliver exceptional user experiences.",
+    "description3": "Whether it's complex web applications, enterprise platforms, or freelance projects, I bring solid technical expertise and a passion for excellence in every line of code.",
+    "features": {
+      "cleanCode": {
+        "title": "Next.js & React.js",
+        "description": "Building modern web applications with Next.js and React.js, using best practices and scalable architectures"
+      },
+      "creativeDesign": {
+        "title": "Pixel Perfect Web Integration",
+        "description": "Transforming designs into responsive and pixel-perfect websites, with meticulous attention to detail and user experience"
+      },
+      "fastPerformance": {
+        "title": "TypeScript & Performance",
+        "description": "Developing in TypeScript for robust and typed code, with performance optimization and fast loading times"
+      }
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "title": "Fullstack Developer",
+        "company": "Freelance Tunisia",
+        "period": "May 2025 - Present",
+        "description": "Maintaining, optimizing, and evolving a complex project structured in Turborepo including a Next.js application, a React Native application, and a .NET backend. Developing and integrating new modules into different parts of the project (web, mobile, and backend), respecting performance and architecture best practices. Designing and implementing the web and mobile front-end of an absence management application, including the user interface, functional flows, and API integration.",
+        "technologies": ["Next.js", "React Native", "TypeScript", ".NET Core", "Turborepo"]
+      },
+      {
+        "title": "Fullstack JS Developer",
+        "company": "Sofia Technologies",
+        "period": "January 2025 - April 2025",
+        "description": "Identifying, analyzing, and fixing bugs in the RMS to ensure system stability and optimal performance. Implementing tracking systems to monitor traffic in the Revenue Management System (RMS). Documenting modifications and integration processes to ensure traceability and facilitate system maintenance.",
+        "technologies": ["Vue.js", "Nuxt.js", "Node.js", "Express.js", "TypeScript", "JIRA"]
+      },
+      {
+        "title": "Frontend Developer",
+        "company": "Forvis Mazars Tunis",
+        "period": "December 2022 - December 2024",
+        "description": "Creating a platform for Mazarians, including a news feed, useful links, and professional forms. Designing a Next.js and Tailwind UI to evaluate performance. Developing a system to assess and manage internal control, with real-time monitoring and reporting. Creating an ergonomic interface to manage financial assets with interactive and customizable dashboards. Developing modular, reusable, and documented component libraries.",
+        "technologies": ["Angular", "React.js", "Next.js", "Redux Toolkit", "TypeScript", "Tailwind CSS", "Storybook", "JIRA", "Bitbucket", "Azure DevOps", "Git", "Figma"]
+      },
+      {
+        "title": "Fullstack Developer",
+        "company": "ACOBA Monastir",
+        "period": "March 2021 - November 2022",
+        "description": "Developing a platform to monitor security camera feeds in real-time, using Node.js, Express.js, and React.js to ensure performance and scalability. Creating reusable libraries and implementing RESTful APIs for component communication. Code documentation with Swagger and Postman. Deployment on AWS Elastic Beanstalk with secure storage on Amazon S3.",
+        "technologies": ["Node.js", "Express.js", "React.js", "Material-UI", "PHP", "CakePHP", "jQuery", "GitLab", "ClickUp", "AWS", "MySQL"]
+      },
+      {
+        "title": "Frontend Developer (Remote)",
+        "company": "ICIGAI Dubai, United Arab Emirates",
+        "period": "September 2020 - February 2021",
+        "description": "Developing fully responsive websites from mockups created with Adobe XD. Using advanced features such as Media Queries and flexible layout techniques. Designing and developing a chatbot creation platform with RESTful APIs in Node.js. Developing an intuitive user interface with Angular8 and creating a mobile application using Ionic.",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Angular", "Ionic", "TypeScript", "Node.js", "GitLab"]
+      },
+      {
+        "title": "Technical Intern",
+        "company": "Sofia Technologies",
+        "period": "July 2019",
+        "description": "Development of a Mobile Lost and Found application in Flutter for iOS and Android, offering a smooth experience for searching lost items.",
+        "technologies": ["Flutter", "Dart", "Ionic", "React Native"]
+      }
+    ]
+  },
+  "education": {
+    "title": "Academic Path & Certifications",
+    "academic": {
+      "title": "Academic Path",
+      "items": [
+        {
+          "degree": "National Engineering Degree in Computer Science",
+          "institution": "Higher Institute of Applied Sciences and Technology of Sousse",
+          "period": "September 2017 - October 2020",
+          "description": ""
+        },
+        {
+          "degree": "Integrated Preparatory Cycle MPI",
+          "institution": "Higher Institute of Applied Sciences and Technology of Sousse",
+          "period": "September 2015 - June 2017",
+          "description": ""
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "viewCertificate": "View Certificate",
+      "items": [
+        {
+          "name": "Docker Containerization Essentials",
+          "issuer": "Mirantis Training",
+          "period": "February 2024 - March 2024",
+          "description": "Certificate: Les essentiels de la conteneurisation Docker",
+          "link": "https://certification.mirantis.com/83daad8b-01d5-4d8d-9e81-a40631f5ff34#gs.agr882"
+        },
+        {
+          "name": "Digital Service Eco-Design Certificate",
+          "issuer": "greenIT.fr",
+          "period": "January 2024 - February 2024",
+          "description": "Certificat Ecoconception de service numérique",
+          "link": "https://certificat.greenit.fr/certificats/2024.03.13-0-4FXS7-ECO25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.",
+    "info": {
+      "email": "Email",
+      "phone": "Phone & WhatsApp",
+      "location": "Location"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! I'll get back to you soon.",
+      "error": "Failed to send message. Please try again or contact me directly.",
+      "placeholders": {
+        "name": "Your Name",
+        "email": "your.email@example.com",
+        "message": "Your Message"
+      }
+    }
+  },
+  "footer": {
+    "description": "Front End Engineer & Fullstack Developer passionate about creating exceptional web experiences.",
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "builtWith": "Built with",
+    "deployedWith": "Deployed with",
+    "copyright": "Created by",
+    "allRightsReserved": "All rights reserved."
+  }
+}
+
